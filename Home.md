@@ -4,4 +4,6 @@
 - Onderzoek doen naar het omzetten van invoerveld data in een geolocatie
 - Grafiek maken
 
-# 
+# Woensdag 08/07/2020
+- Data inladen van 7 verschillende dagen. Weekgemiddelde en daggemiddelde uitrekenen.
+- Overleg over design
